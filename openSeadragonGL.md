@@ -12,3 +12,6 @@
 |------------|----------|----------------------------------------------------------------------| 
 | _callback_ | Function | Write _callback_(_event_) to use _seaGL_ shaders on the current tile | 
 | _event_    | Object   | openSeadragon event for ['tile-drawing'][11] or ['tile-loaded'][12]  | 
+
+[11]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-drawing
+[12]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-loaded
