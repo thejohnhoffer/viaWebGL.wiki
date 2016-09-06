@@ -5,7 +5,7 @@
 ## Overview
 This site hosts code, demos, and guides for two image processing tools:
 * __viaWebGL__: A standalone kit lets you quickly run [GLSL shaders][4] on an Image or Canvas.
-* __openSeadragonGL__: With [__openSeadragon__][5] and __viaWebGL__, this kit lets you run [WebGL GLSL shaders][4] on many kinds of [really big tiled images][8].
+* __openSeadragonGL__: With [__openSeadragon__][5] and __viaWebGL__, this kit lets you run [GLSL shaders][4] on many kinds of [really big tiled images][8].
 
 ## The Two Tools
 * [openSeaDragonGL][2]
