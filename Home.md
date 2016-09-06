@@ -2,7 +2,7 @@
 * [Read the ReadMe][0]
 * [Get the Code][3]
 
-## How to code via GL 
+## functions in the code
 * [openSeaDragonGL][2]
 * [viaWebGL][1]
 
