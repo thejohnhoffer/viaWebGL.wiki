@@ -1,4 +1,4 @@
-## How to run viaWebGL 
+## How to code via GL 
 
 * [openSeaDragonGL][2]
 * [viaWebGL][1]
