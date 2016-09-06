@@ -2,7 +2,7 @@
 * [Read the ReadMe][0]
 * [Get the Code][3]
 
-## The Namespaces used
+## The Namespaces
 * [openSeaDragonGL][2]
 * [viaWebGL][1]
 
