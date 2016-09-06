@@ -1,3 +1,4 @@
+seaGL = new openSeadragonGL(_options_ \<optional\>)
 
 ###seaGL.addHandler(_eventName_, _tile-handler_ \<optional\>)
 
