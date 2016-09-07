@@ -1,5 +1,5 @@
 # openSeadragonGL methods
-#`seaGL = new openSeadragonGL(options <optional>)`
+#`seaGL = new openSeadragonGL(<options>)`
 
 | Options       | Type   | About             | Default        | 
 |--------------|--------|-------------------|----------------| 
@@ -9,7 +9,7 @@
 | `tile\_pos`  | String | glsl uniform name | 'a\_tile\_pos' | 
 
 
-##`seaGL.addHandler(eventName, tile-handler <optional>)`
+##`seaGL.addHandler(eventName, < tile-handler >)`
 
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
@@ -35,9 +35,9 @@
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
 | `viaGL`        | viaWebGL    | Get or set any attributes given in the [viaWebGL Guide][13]          | 
-| `event-object` | Object      | See **`event-object type chart`** below                                | 
+| `event-object` | Object      | See **_event-object type chart_** below                                | 
 
-| `event-object type chart` | called on 'tile-drawing' | called on 'tile-loaded' | 
+| _event-object type chart_ | called on 'tile-drawing' | called on 'tile-loaded' | 
 |------------------------|--------------------------|-------------------------| 
 | **event 'gl-loaded'**  | WebGLProgram             | WebGLProgram            | 
 | **event 'gl-drawing'** | HTMLCanvasElement        | HTMLImageElement        | 
