@@ -24,6 +24,13 @@ Pass `<options>` keys for any viaWebGL attributes.
 | `source`    | HTMLImageElement | Draw `source` to `container` through shaders  |
 Call when all viaGL attributes have been set as needed.
 
+##`viaGL.toCanvas(<source>)`
+
+| Parameters       | Type   | About             |
+|--------------|--------|-------------------|
+| `source`    | HTMLImageElement or HTMLCanvasElement | Draw `source` to `canvas` through shaders  |
+Call after `viaGL.init` to return a HTMLCanvasElement of the `source` via the shaders.
+
 ###`gl-handler(viaGL, event-object)`
 * Assign `viaGL['gl-loaded'] = gl-handler` to write webGL once with shaders
 * Assign `viaGL['gl-drawing'] = gl-handler` to write webGL per draw call
