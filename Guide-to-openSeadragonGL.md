@@ -1,5 +1,5 @@
 # openSeadragonGL methods
-##`seaGL = new openSeadragonGL(options` \<optional\>`)`
+##`seaGL = new openSeadragonGL(options <optional>)`
 
 | `options`       | Type   | About             | Default        | 
 |--------------|--------|-------------------|----------------| 
@@ -9,28 +9,28 @@
 | `tile\_pos`  | String | glsl uniform name | 'a\_tile\_pos' | 
 
 
-###`seaGL.addHandler(_eventName_, _tile-handler_ \<optional\>)`
+###`seaGL.addHandler(eventName, tile-handler \optional>)`
 
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
 | `eventName`      | String   | "tile-drawing" or "tile-loaded"          | 
 | `tile-handler`   | Function | If none— sends each tile to shaders once | 
 
-* ***`tile-handler(_callback_, _event_)`***
+* ***`tile-handler(callback, event)`***
 
 | Parameter  | Type     | About                                                                | 
 |------------|----------|----------------------------------------------------------------------| 
 | `callback` | Function | Write `callback(event)` to use `seaGL` shaders on the tile         | 
 | `event`    | Object   | openSeadragon event for ['tile-drawing'][11] or ['tile-loaded'][12]  | 
 
-###`seaGL.addHandler(_eventName_, _gl-handler_)`
+###`seaGL.addHandler(eventName, gl-handler)`
 
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
 | `eventName`      | String   | "gl-drawing" or "gl-loaded"              | 
 | `gl-handler`     | Function | Needed for custom access to the webGL API| 
 
-* **`gl-handler(_viaGL_, _event-object_)`**
+* **`gl-handler(viaGL, event-object)`**
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
@@ -42,9 +42,9 @@
 | **event 'gl-loaded'**  | WebGLProgram             | WebGLProgram            | 
 | **event 'gl-drawing'** | HTMLCanvasElement        | HTMLImageElement        | 
 
-###`seaGL.button(_options_)`
+###`seaGL.button(options)`
 
-| Option     | Type     | About                                    | Default                | 
+| `options`     | Type     | About                                    | Default                | 
 |------------|----------|------------------------------------------|------------------------| 
 | `onClick`  | Function | button-handler function                  | _seaGL.shade_          | 
 | `tooltip`  | String   | Custom button description                | null                   | 
