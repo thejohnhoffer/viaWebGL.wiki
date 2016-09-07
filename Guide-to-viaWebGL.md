@@ -9,7 +9,7 @@
 | `height`  | Number | value of `u_tile_size.y` | 128 | 
 | `width`  | Number | value of `u_tile_size.x` | 128 | 
 | `gl-drawing`  | Function | Set to custom `gl-handler` | (e) => e | 
-| `gl-loaded`  | Function | gl-handler | (e) => e | 
+| `gl-loaded`  | Function | Set to custom `gl-handler` | (e) => e | 
 
 # openSeadragonGL methods
 #`viaGL = new viaWebGL(<options>)`
