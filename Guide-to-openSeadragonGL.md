@@ -38,6 +38,7 @@
 | _state_    | Object      | See Object _state_ type chart below                                 | 
 
 **Object _state_ type chart**
+
 | _gl-handler_       | called on 'tile-drawing' | called on 'tile-loaded' | 
 |--------------------|--------------------------|-------------------------| 
 | event 'gl-loaded'  | WebGLProgram             | WebGLProgram            | 
