@@ -6,8 +6,12 @@ This site hosts code, demos, and guides for two image processing tools:
 ## Read the [guide to openSeaDragonGL][2]
 **[Get all the code][10] — [See the source][14]**
 
+Live example [Source][16] and [Demo][18]
+
 ## Read the [guide to viaWebGL][1]
 **[Get the code][11] — [See the source][15]**
+
+Live example [Source][17] and [Demo][19]
 
 [1]: https://github.com/thejohnhoffer/viaWebGL/wiki/Guide-to-viaWebGL
 [2]: https://github.com/thejohnhoffer/viaWebGL/wiki/Guide-to-openSeadragonGL
@@ -19,3 +23,8 @@ This site hosts code, demos, and guides for two image processing tools:
 [11]: https://github.com/thejohnhoffer/viaWebGL/releases/download/v1/viaWebGL_v1.zip
 [14]: https://github.com/thejohnhoffer/viaWebGL/blob/master/tools/openSeadragonGL.js
 [15]: https://github.com/thejohnhoffer/viaWebGL/blob/master/tools/viaWebGL.js
+
+[16]: https://github.com/thejohnhoffer/viaWebGL/tree/master/demo/dzi
+[17]: https://github.com/thejohnhoffer/viaWebGL/tree/master/demo/svg
+[18]: https://thejohnhoffer.github.io/viaWebGL/demo/dzi/index.html
+[19]: https://thejohnhoffer.github.io/viaWebGL/demo/svg/index.html
