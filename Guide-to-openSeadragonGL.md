@@ -28,6 +28,8 @@ Call when all seaGL attributes have been set as needed.
 | `eventName`      | String   | "tile-drawing" or "tile-loaded"          | 
 | `tile-handler`   | Function | If none— sends each tile to shaders once | 
 
+Call to add a handler for each image on load or each tile on draw.
+
 ###`tile-handler(callback, event)`
 **returns None**
 
