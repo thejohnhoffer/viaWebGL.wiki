@@ -9,8 +9,8 @@ This site hosts code, demos, and guides for two image processing tools:
 ## Read the [guide to viaWebGL][1]
 **[Get the code][11] — [See the source][15]**
 
-[1]: https://github.com/thejohnhoffer/viaWebGL/wiki/How-to:-viaWebGL
-[2]: https://github.com/thejohnhoffer/viaWebGL/wiki/How-to:-openSeadragonGL
+[1]: https://github.com/thejohnhoffer/viaWebGL/wiki/Guide-to-viaWebGL
+[2]: https://github.com/thejohnhoffer/viaWebGL/wiki/Guide-to-openSeadragonGL
 [4]: http://webglfundamentals.org/webgl/lessons/webgl-shaders-and-glsl.html
 [5]: https://openseadragon.github.io
 [8]: https://openseadragon.github.io/#examples-and-features
