@@ -23,7 +23,7 @@ Usage: `viaGL['gl-drawing'] = gl-handler` or `viaGL['gl-loaded'] = gl-handler`
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
-| `viaGL`        | viaWebGL    | Get or set any attributes given in the [viaWebGL Guide][13]          | 
+| `viaGL`        | viaWebGL    | Get or set any viaGL attributes         | 
 | `event-object` | Object      | See **_event-object type chart_** below                                | 
 
 | _event-object type chart_ | called on 'tile-drawing' | called on 'tile-loaded' | 
