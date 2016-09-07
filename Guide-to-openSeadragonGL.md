@@ -30,14 +30,14 @@
 | _eventName_      | String   | "gl-drawing" or "gl-loaded"              | 
 | _gl-handler_     | Function | Needed for custom access to the webGL API| 
 
-* **gl-handler(_viaGL_, _state_)**
+* **gl-handler(_viaGL_, _event-object_)**
 
-| Parameter  | Type        | About                                                                | 
-|------------|-------------|----------------------------------------------------------------------| 
-| _viaGL_    | viaWebGL    | Get or set any of the attributes listed in the [viaWebGLGuide][13]   | 
-| _state_    | Object      | See Object _state_ type chart below                                  | 
+| Parameter      | Type        | About                                                                | 
+|----------------|-------------|----------------------------------------------------------------------| 
+| _viaGL_        | viaWebGL    | Get or set any of the attributes listed in the [viaWebGLGuide][13]   | 
+| _event-object_ | Object      | See _event-object_ type chart below                                  | 
 
-* **Object _state_ type chart**
+* **_event-object_ type chart**
 
 | _gl-handler_       | called on 'tile-drawing' | called on 'tile-loaded' | 
 |--------------------|--------------------------|-------------------------| 
