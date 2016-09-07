@@ -41,8 +41,8 @@
 
 | _gl-handler_       | called on 'tile-drawing' | called on 'tile-loaded' | 
 |--------------------|--------------------------|-------------------------| 
-| event 'gl-loaded'  | WebGLProgram             | WebGLProgram            | 
-| event 'gl-drawing' | HTMLCanvasElement        | HTMLImageElement        | 
+| **event 'gl-loaded'**  | WebGLProgram             | WebGLProgram            | 
+| **event 'gl-drawing'** | HTMLCanvasElement        | HTMLImageElement        | 
 
 ###seaGL.button(_options_)
 
