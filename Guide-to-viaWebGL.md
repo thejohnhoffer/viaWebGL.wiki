@@ -19,6 +19,7 @@
 Call when all viaGL attributes have been set as needed.
 
 ###`gl-handler(viaGL, event-object)`
+Assign to `viaGL['gl-drawing']` or `viaGL['gl-loaded']`
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
