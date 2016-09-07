@@ -81,6 +81,8 @@ Call to add a handler for each WebGL on loaded shaders or each draw call.
 | `srcDown`  | String   | `prefix` + `name` +'\_pressed.png'       | 'tool\_pressed.png'    | 
 | `srcGroup` | String   | `prefix` + `name` +'\_grouphover.png'    | 'tool\_grouphover.png' | 
 
+Call to add your carefully named button files to the openSeadragon Toolbar.
+
 [9]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#Viewer
 [10]: https://openseadragon.github.io/docs/OpenSeadragon.html#.Options
 [11]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-drawing
