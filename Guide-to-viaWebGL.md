@@ -37,13 +37,14 @@ Call after `viaGL.init()` to return a canvas of `source` via the shaders.
 
 ###`gl-handler(viaGL, event-object)`
 **Returns None**
-* Assign `viaGL['gl-loaded'] = gl-handler` to write webGL once with shaders
-* Assign `viaGL['gl-drawing'] = gl-handler` to write webGL per draw call
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
 | `viaGL`        | viaWebGL    | Get or set any viaGL attributes         | 
 | `event-object` | Object      | See **_event-object type chart_** below                                | 
+
+* Assign `viaGL['gl-loaded'] = gl-handler` to write webGL once with shaders
+* Assign `viaGL['gl-drawing'] = gl-handler` to write webGL per draw call
 
 | _event-object type chart_ | called on 'tile-drawing' | called on 'tile-loaded' | 
 |------------------------|--------------------------|-------------------------| 
