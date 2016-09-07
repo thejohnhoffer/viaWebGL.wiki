@@ -9,14 +9,18 @@
 # openSeadragonGL methods
 
 ##`seaGL = new openSeadragonGL(openSD)`
+**returns openSeadragonGL (chainable)**
+
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
 | `openSD`         | OpenSeadragon.Viewer   | [Initialized][9] with [Options][10] | 
 
 ##`seaGL.init()`
+**returns openSeadragonGL (chainable)**
 Call when all seaGL attributes have been set as needed.
 
 ##`seaGL.addHandler(eventName, <tile-handler>)`
+**returns None**
 
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
@@ -24,6 +28,7 @@ Call when all seaGL attributes have been set as needed.
 | `tile-handler`   | Function | If none— sends each tile to shaders once | 
 
 ###`tile-handler(callback, event)`
+**returns None**
 
 | Parameter  | Type     | About                                                                | 
 |------------|----------|----------------------------------------------------------------------| 
@@ -31,6 +36,7 @@ Call when all seaGL attributes have been set as needed.
 | `event`    | Object   | openSeadragon event for ['tile-drawing'][11] or ['tile-loaded'][12]  | 
 
 ##`seaGL.addHandler(eventName, gl-handler)`
+**returns None**
 
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
@@ -38,6 +44,7 @@ Call when all seaGL attributes have been set as needed.
 | `gl-handler`     | Function | Needed for custom access to the webGL API| 
 
 ###`gl-handler(viaGL, event-object)`
+**returns None**
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
@@ -50,6 +57,7 @@ Call when all seaGL attributes have been set as needed.
 | **event 'gl-drawing'** | HTMLCanvasElement        | HTMLImageElement        | 
 
 ##`seaGL.button(options)`
+**returns None**
 
 | Options     | Type     | About                                    | Default                | 
 |------------|----------|------------------------------------------|------------------------| 
