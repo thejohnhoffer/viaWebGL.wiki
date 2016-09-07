@@ -4,12 +4,10 @@ This site hosts code, demos, and guides for two image processing tools:
 * __openSeadragonGL__: With [__openSeadragon__][5] and __viaWebGL__, this kit lets you run [GLSL shaders][4] on many kinds of [big zoomable images][8].
 
 ## [How to use openSeaDragonGL][2]
-* [Get all the code][10]
-* [See the source][14]
+### [Get all the code][10] — [See the source][14]
 
 ## [How to use viaWebGL][1]
-* [Get the code][11]
-* [See the source][15]
+### [Get the code][11] — [See the source][15]
 
 [1]: https://github.com/thejohnhoffer/viaWebGL/wiki/viaWebGL
 [2]: https://github.com/thejohnhoffer/viaWebGL/wiki/openSeaDragonGL
