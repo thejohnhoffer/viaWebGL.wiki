@@ -19,7 +19,7 @@ This site hosts code, demos, and guides for two image processing tools:
 [5]: https://openseadragon.github.io
 [8]: https://openseadragon.github.io/#examples-and-features
 
-[10]: https://github.com/thejohnhoffer/viaWebGL/files/458084/v1_1_1.zip
-[11]: https://github.com/thejohnhoffer/viaWebGL/files/458083/viaWebGL__v1_1_1.zip
+[10]: https://github.com/thejohnhoffer/viaWebGL/files/459195/v1.zip
+[11]: https://github.com/thejohnhoffer/viaWebGL/files/459196/viaWebGL_v1.zip
 [14]: https://github.com/thejohnhoffer/viaWebGL/blob/master/tools/openSeadragonGL.js
 [15]: https://github.com/thejohnhoffer/viaWebGL/blob/master/tools/viaWebGL.js
