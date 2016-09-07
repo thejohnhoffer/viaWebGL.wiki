@@ -24,7 +24,7 @@ Pass `<options>` keys for any viaWebGL attributes.
 | `source`    | HTMLImageElement | Draw `source` to `container` via shaders  |
 Call when all viaGL attributes have been set as needed.
 
-##`viaGL.toCanvas(<source>)`
+##`viaGL.toCanvas(source)`
 
 | Parameters       | Type   | About             |
 |--------------|--------|-------------------|
