@@ -13,13 +13,13 @@
 
 # openSeadragonGL methods
 #`viaGL = new viaWebGL(<options>)`
-`<options>` can have keys for any viaWebGL attributes.
+Pass `<options>` keys for any viaWebGL attributes.
 
 ##`viaGL.init()`
 Call when all viaGL attributes have been set as needed.
 
 ###`gl-handler(viaGL, event-object)`
-Usage: `viaGL['gl-drawing'] = gl-handler` or `viaGL['gl-loaded'] = gl-handler`
+Assign `viaGL['gl-drawing'] = gl-handler` or `viaGL['gl-loaded'] = gl-handler`
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
