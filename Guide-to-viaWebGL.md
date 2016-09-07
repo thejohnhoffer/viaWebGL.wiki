@@ -8,8 +8,10 @@
 | `pos`  | String | glsl varying vec2 | 'a\_pos' | 
 | `height`  | Number | value of `u_tile_size.y` | 128 | 
 | `width`  | Number | value of `u_tile_size.x` | 128 | 
+|`container` | HTMLDivElement | Draw here on `viaGL.init` | none |
 | `gl-drawing`  | Function | Set to custom `gl-handler` | (e) => e | 
 | `gl-loaded`  | Function | Set to custom `gl-handler` | (e) => e | 
+|`onclick` | String | `viaGL.onclick = 'toggle'` | none |
 
 # openSeadragonGL methods
 #`viaGL = new viaWebGL(<options>)`
@@ -19,7 +21,7 @@ Pass `<options>` keys for any viaWebGL attributes.
 
 | Parameters       | Type   | About             |
 |--------------|--------|-------------------|
-| `source`    | HTMLImageElement | Pass image to `container` through shaders  |
+| `source`    | HTMLImageElement | Pass `source` to `container` through shaders  |
 Call when all viaGL attributes have been set as needed.
 
 ###`gl-handler(viaGL, event-object)`
