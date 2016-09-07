@@ -1,5 +1,3 @@
-* [Get the Code][3]
-
 ## Overview
 This site hosts code, demos, and guides for two image processing tools:
 * __viaWebGL__: A standalone kit lets you quickly run [GLSL shaders][4] on an Image or Canvas.
