@@ -1,5 +1,3 @@
-## Basics
-* [Read the ReadMe][0]
 * [Get the Code][3]
 
 ## Overview
