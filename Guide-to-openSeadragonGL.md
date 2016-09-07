@@ -20,7 +20,7 @@
 
 | Parameter  | Type     | About                                                                | 
 |------------|----------|----------------------------------------------------------------------| 
-| _callback_ | Function | Write _callback_(_event_) to use _seaGL_ shaders on the current tile | 
+| _callback_ | Function | Write _callback_(_event_) to use _seaGL_ shaders on the tile         | 
 | _event_    | Object   | openSeadragon event for ['tile-drawing'][11] or ['tile-loaded'][12]  | 
 
 ###seaGL.addHandler(_eventName_, _gl-handler_)
