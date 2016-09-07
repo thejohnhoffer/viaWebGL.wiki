@@ -1,7 +1,7 @@
 # openSeadragonGL methods
-##`seaGL = new openSeadragonGL(_options_ \<optional\>)`
+##`seaGL = new openSeadragonGL(options` \<optional\>`)`
 
-| Option       | Type   | About             | Default        | 
+| `options`       | Type   | About             | Default        | 
 |--------------|--------|-------------------|----------------| 
 | `vShader`    | String | file path         | 'vShader.glsl' | 
 | `fShader`   | String | file path         | 'fShader.glsl' | 
@@ -30,7 +30,7 @@
 | `eventName`      | String   | "gl-drawing" or "gl-loaded"              | 
 | `gl-handler`     | Function | Needed for custom access to the webGL API| 
 
-* **gl-handler(_viaGL_, _event-object_)**
+* **`gl-handler(_viaGL_, _event-object_)`**
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
