@@ -9,7 +9,7 @@
 | `tile\_pos`  | String | glsl uniform name | 'a\_tile\_pos' | 
 
 
-##`seaGL.addHandler(eventName, tile-handler \optional>)`
+##`seaGL.addHandler(eventName, tile-handler <optional>)`
 
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
