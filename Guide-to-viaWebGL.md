@@ -30,7 +30,7 @@ Call when all viaGL attributes have been set as needed.
 | Parameters       | Type   | About             |
 |--------------|--------|-------------------|
 | `source`    | HTMLImageElement or HTMLCanvasElement | Return `canvas` via shaders  |
-Call after `viaGL.init` to return a canvas of the `source` via the shaders.
+Call after `viaGL.init()` to return a canvas of the `source` via the shaders.
 
 ###`gl-handler(viaGL, event-object)`
 * Assign `viaGL['gl-loaded'] = gl-handler` to write webGL once with shaders
