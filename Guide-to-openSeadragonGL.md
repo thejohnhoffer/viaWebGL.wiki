@@ -5,7 +5,7 @@
 | `fShader`   | String | file path         | 'fShader.glsl' | 
 | `tile_size` | String | glsl uniform vec2 | 'u\_tile\_size'| 
 | `tile_pos`  | String | glsl varying vec2 | 'a\_tile\_pos' | 
-| `pos`  | String | glsl varying vec2 | 'a\_tile\_pos' | 
+| `pos`  | String | glsl varying vec2 | 'a\_pos' | 
 # openSeadragonGL methods
 
 ##`seaGL = new openSeadragonGL(openSD)`
