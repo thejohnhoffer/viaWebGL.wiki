@@ -10,5 +10,8 @@
 | `width`  | Number | value of `u_tile_size.x` | 128 | 
 
 # openSeadragonGL methods
-#`seaGL = new viaWebGL(<options>)`
+#`viaGL = new viaWebGL(<options>)`
 `<options>` can have keys for any viaWebGL attributes.
+
+##`viaGL.init()`
+Call when all viaGL attributes have been set as needed.
