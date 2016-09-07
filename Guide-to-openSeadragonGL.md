@@ -34,7 +34,7 @@
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
-| _viaGL_        | viaWebGL    | Get or set any of the attributes listed in the [viaWebGLGuide][13]   | 
+| _viaGL_        | viaWebGL    | Get or set any of the attributes in the [viaWebGL Guide][13]   | 
 | _event-object_ | Object      | See _event-object_ type chart below                                  | 
 
 * **_event-object_ type chart**
