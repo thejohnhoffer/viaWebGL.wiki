@@ -47,7 +47,9 @@ Call to add a handler for each image on load or each tile on draw.
 | `gl-handler`     | Function | Needed for custom access to the webGL API| 
 
 ###`gl-handler(viaGL, event-object)`
-**returns None**
+**Returns None**
+* Assign `seaGL.addHandler('gl-loaded', gl-handler)` to write webGL once with shaders
+* Assign `seaGL.addHandler('gl-drawing', gl-handler)` to write webGL per draw call
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
