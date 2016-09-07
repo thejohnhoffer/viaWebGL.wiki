@@ -21,7 +21,7 @@ Pass `<options>` keys for any viaWebGL attributes.
 
 | Parameters       | Type   | About             |
 |--------------|--------|-------------------|
-| `source`    | HTMLImageElement | Pass `source` to `container` through shaders  |
+| `source`    | HTMLImageElement | Draw `source` to `container` through shaders  |
 Call when all viaGL attributes have been set as needed.
 
 ###`gl-handler(viaGL, event-object)`
