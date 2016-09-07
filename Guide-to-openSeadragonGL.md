@@ -16,12 +16,32 @@
 | _eventName_      | String   | "tile-drawing" or "tile-loaded"          | 
 | _tile-handler_   | Function | If none— sends each tile to shaders once | 
 
-###tile-handler(_callback_, _event_)
+####tile-handler(_callback_, _event_)
 
 | Parameter  | Type     | About                                                                | 
 |------------|----------|----------------------------------------------------------------------| 
 | _callback_ | Function | Write _callback_(_event_) to use _seaGL_ shaders on the current tile | 
 | _event_    | Object   | openSeadragon event for ['tile-drawing'][11] or ['tile-loaded'][12]  | 
+
+###seaGL.addHandler(_eventName_, _gl-handler_)
+
+| Parameter        | Type     | About                                    | 
+|------------------|----------|------------------------------------------| 
+| _eventName_      | String   | "gl-drawing" or "gl-loaded"              | 
+| _gl-handler_     | Function | Needed for custom access to the webGL API| 
+
+####gl-handler(_viaGL_, _state_)
+
+| Parameter  | Type        | About                                                                | 
+|------------|-------------|----------------------------------------------------------------------| 
+| _viaGL_    | viaWebGL    | Write _callback_(_event_) to use _seaGL_ shaders on the current tile | 
+| _state_    | Object      | See Object _state_ type chart below                                 | 
+
+**Object _state_ type chart**
+| _gl-handler_       | called on 'tile-drawing' | called on 'tile-loaded' | 
+|--------------------|--------------------------|-------------------------| 
+| event 'gl-loaded'  | WebGLProgram             | WebGLProgram            | 
+| event 'gl-drawing' | HTMLCanvasElement        | HTMLImageElement        | 
 
 ###seaGL.button(_options_)
 
