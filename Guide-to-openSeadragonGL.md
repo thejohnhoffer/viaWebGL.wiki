@@ -38,8 +38,8 @@ Call to add a handler for each image on load or each tile on draw.
 | `callback` | Function | Write `callback(event)` to use `seaGL` shaders on the tile         | 
 | `event`    | Object   | openSeadragon event for ['tile-drawing'][11] or ['tile-loaded'][12]  | 
 
-* Assign `seaGL.addHandler('gl-loaded', tile-handler)` to set conditions for `callback(event)`.
-* Assign `seaGL.addHandler('gl-drawing', tile-handler)` to set conditions for `callback(event)`.
+* Assign `seaGL.addHandler('gl-loaded', tile-handler)` to conditionally `callback(event)`.
+* Assign `seaGL.addHandler('gl-drawing', tile-handler)` to conditionally `callback(event)`.
 
 ##`seaGL.addHandler(eventName, gl-handler)`
 **returns None**
