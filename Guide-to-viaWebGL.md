@@ -3,9 +3,10 @@
 |--------------|--------|-------------------|----------------| 
 | `vShader`    | String | file path         | 'vShader.glsl' | 
 | `fShader`   | String | file path         | 'fShader.glsl' | 
-| `tile\_size` | String | glsl uniform name | 'u\_tile\_size'| 
-| `tile\_pos`  | String | glsl uniform name | 'a\_tile\_pos' | 
+| `tile_size` | String | glsl uniform name | 'u_tile_size'| 
+| `tile_pos`  | String | glsl uniform name | 'a_tile_pos' | 
+| `height`  | Number | value of `u_tile_size.y` | 'a_tile_pos' | 
 
 # openSeadragonGL methods
 #`seaGL = new viaWebGL(<options>)`
-`<options>` can contain any viaWebGL attributes
+`<options>` can have keys for any viaWebGL attributes.
