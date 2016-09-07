@@ -73,9 +73,9 @@ Call to add a handler for each WebGL on loaded shaders or each draw call.
 | Options     | Type     | About                                    | Default                | 
 |------------|----------|------------------------------------------|------------------------| 
 | `onClick`  | Function | button-handler function                  | `seaGL.shade`          | 
-| `<tooltip>`  | String   | Custom button description                | null                   | 
-| `prefix`   | String   | Filepath for all icons                   | ''                     | 
 | `name`     | String   | String begins all icons                  | 'tool'                 | 
+| `<prefix>`   | String   | Filepath for all icons                   | ''                     | 
+| `<tooltip>`  | String   | Custom button description                | null                   | 
 | `<srcRest>`  | String   | `prefix` + `name` +'\_rest.png'          | 'tool\_rest.png'       | 
 | `<srcHover>` | String   | `prefix` + `name` +'\_hover.png'         | 'tool\_hover.png'      | 
 | `<srcDown>`  | String   | `prefix` + `name` +'\_pressed.png'       | 'tool\_pressed.png'    | 
