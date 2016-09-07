@@ -72,14 +72,14 @@ Call to add a handler for each WebGL on loaded shaders or each draw call.
 
 | Options     | Type     | About                                    | Default                | 
 |------------|----------|------------------------------------------|------------------------| 
-| `onClick`  | Function | button-handler function                  | _seaGL.shade_          | 
-| `tooltip`  | String   | Custom button description                | null                   | 
+| `onClick`  | Function | button-handler function                  | `seaGL.shade`          | 
+| `<tooltip>`  | String   | Custom button description                | null                   | 
 | `prefix`   | String   | Filepath for all icons                   | ''                     | 
 | `name`     | String   | String begins all icons                  | 'tool'                 | 
-| `srcRest`  | String   | `prefix` + `name` +'\_rest.png'          | 'tool\_rest.png'       | 
-| `srcHover` | String   | `prefix` + `name` +'\_hover.png'         | 'tool\_hover.png'      | 
-| `srcDown`  | String   | `prefix` + `name` +'\_pressed.png'       | 'tool\_pressed.png'    | 
-| `srcGroup` | String   | `prefix` + `name` +'\_grouphover.png'    | 'tool\_grouphover.png' | 
+| `<srcRest>`  | String   | `prefix` + `name` +'\_rest.png'          | 'tool\_rest.png'       | 
+| `<srcHover>` | String   | `prefix` + `name` +'\_hover.png'         | 'tool\_hover.png'      | 
+| `<srcDown>`  | String   | `prefix` + `name` +'\_pressed.png'       | 'tool\_pressed.png'    | 
+| `<srcGroup>` | String   | `prefix` + `name` +'\_grouphover.png'    | 'tool\_grouphover.png' | 
 
 Call to add your carefully named button files to the openSeadragon Toolbar.
 
