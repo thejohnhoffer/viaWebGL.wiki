@@ -34,8 +34,8 @@
 
 | Parameter  | Type        | About                                                                | 
 |------------|-------------|----------------------------------------------------------------------| 
-| _viaGL_    | viaWebGL    | Write _callback_(_event_) to use _seaGL_ shaders on the current tile | 
-| _state_    | Object      | See Object _state_ type chart below                                 | 
+| _viaGL_    | viaWebGL    | Get or set any of the attributes listed in the [viaWebGLGuide][13]   | 
+| _state_    | Object      | See Object _state_ type chart below                                  | 
 
 * **Object _state_ type chart**
 
@@ -59,3 +59,4 @@
 
 [11]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-drawing
 [12]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-loaded
+[13]: https://github.com/thejohnhoffer/viaWebGL/wiki/Guide-to-viaWebGL
