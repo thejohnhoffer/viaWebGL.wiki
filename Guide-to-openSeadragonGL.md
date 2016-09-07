@@ -13,6 +13,7 @@
 |------------------|----------|------------------------------------------| 
 | `openSD`         | OpenSeadragon.Viewer   | [Initialized][9] with [Options][10] | 
 
+##`seaGL = seaGL.init()`
 
 ##`seaGL.addHandler(eventName, <tile-handler>)`
 
