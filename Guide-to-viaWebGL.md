@@ -19,7 +19,8 @@ Pass `<options>` keys for any viaWebGL attributes.
 Call when all viaGL attributes have been set as needed.
 
 ###`gl-handler(viaGL, event-object)`
-Assign `viaGL['gl-drawing'] = gl-handler` or `viaGL['gl-loaded'] = gl-handler`
+* Assign `viaGL['gl-loaded'] = gl-handler` to write webGL once with shaders
+* Assign `viaGL['gl-drawing'] = gl-handler` to write webGL per draw call
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
