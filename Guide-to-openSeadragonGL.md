@@ -17,6 +17,7 @@
 
 ##`seaGL.init()`
 **returns openSeadragonGL (chainable)**
+—
 Call when all seaGL attributes have been set as needed.
 
 ##`seaGL.addHandler(eventName, <tile-handler>)`
