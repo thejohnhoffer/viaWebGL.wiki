@@ -8,8 +8,8 @@
 | `pos`  | String | glsl varying vec2 | 'a\_pos' | 
 | `height`  | Number | value of `u_tile_size.y` | 128 | 
 | `width`  | Number | value of `u_tile_size.x` | 128 | 
-| `gl-drawing`  | Function |  | `(e) => e` | 
-| `gl-loaded`  | Function |  | `(e) => e` | 
+| `gl-drawing`  | Function |  | (e) => e | 
+| `gl-loaded`  | Function |  | (e) => e | 
 
 # openSeadragonGL methods
 #`viaGL = new viaWebGL(<options>)`
