@@ -14,6 +14,7 @@
 | `openSD`         | OpenSeadragon.Viewer   | [Initialized][9] with [Options][10] | 
 
 ##`seaGL = seaGL.init()`
+Call when all seaGL attributes have been set as needed.
 
 ##`seaGL.addHandler(eventName, <tile-handler>)`
 
