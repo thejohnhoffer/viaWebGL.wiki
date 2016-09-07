@@ -13,11 +13,14 @@
 | `gl-loaded`  | Function | Set to custom `gl-handler` | (e) => e | 
 |`onclick` | String | `viaGL.onclick = 'toggle'` | none |
 
-# openSeadragonGL methods
+# viaWebGL methods
 #`viaGL = new viaWebGL(<options>)`
+**Returns viaWebGL (chainable)**
+
 Pass `<options>` keys for any viaWebGL attributes.
 
 ##`viaGL.init(<source>)`
+**Returns viaWebGL (chainable)**
 
 | Parameters       | Type   | About             |
 |--------------|--------|-------------------|
@@ -30,9 +33,10 @@ Call when all viaGL attributes have been set as needed.
 | Parameters       | Type   | About             |
 |--------------|--------|-------------------|
 | `source`    | HTMLImageElement or HTMLCanvasElement | Return `canvas` via shaders  |
-Call after `viaGL.init()` to return a canvas of the `source` via the shaders.
+Call after `viaGL.init()` to return a canvas of `source` via the shaders.
 
 ###`gl-handler(viaGL, event-object)`
+**Returns None**
 * Assign `viaGL['gl-loaded'] = gl-handler` to write webGL once with shaders
 * Assign `viaGL['gl-drawing'] = gl-handler` to write webGL per draw call
 
