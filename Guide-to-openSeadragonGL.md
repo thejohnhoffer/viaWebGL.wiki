@@ -1,5 +1,5 @@
-## openSeadragonGL methods
-###seaGL = new openSeadragonGL(_options_ \<optional\>)
+# openSeadragonGL methods
+##seaGL = new openSeadragonGL(_options_ \<optional\>)
 
 | Option       | Type   | About             | Default        | 
 |--------------|--------|-------------------|----------------| 
