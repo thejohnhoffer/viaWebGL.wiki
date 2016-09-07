@@ -8,8 +8,8 @@
 | `pos`  | String | glsl varying vec2 | 'a\_pos' | 
 | `height`  | Number | value of `u_tile_size.y` | 128 | 
 | `width`  | Number | value of `u_tile_size.x` | 128 | 
-| `gl-drawing`  | Function |  | (e) => e | 
-| `gl-loaded`  | Function |  | (e) => e | 
+| `gl-drawing`  | Function | Set to custom `gl-handler` | (e) => e | 
+| `gl-loaded`  | Function | gl-handler | (e) => e | 
 
 # openSeadragonGL methods
 #`viaGL = new viaWebGL(<options>)`
@@ -17,3 +17,15 @@
 
 ##`viaGL.init()`
 Call when all viaGL attributes have been set as needed.
+
+###`gl-handler(viaGL, event-object)`
+
+| Parameter      | Type        | About                                                                | 
+|----------------|-------------|----------------------------------------------------------------------| 
+| `viaGL`        | viaWebGL    | Get or set any attributes given in the [viaWebGL Guide][13]          | 
+| `event-object` | Object      | See **_event-object type chart_** below                                | 
+
+| _event-object type chart_ | called on 'tile-drawing' | called on 'tile-loaded' | 
+|------------------------|--------------------------|-------------------------| 
+| **event 'gl-loaded'**  | WebGLProgram             | WebGLProgram            | 
+| **event 'gl-drawing'** | HTMLCanvasElement        | HTMLImageElement        | 
