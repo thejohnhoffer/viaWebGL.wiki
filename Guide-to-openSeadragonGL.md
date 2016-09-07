@@ -54,6 +54,8 @@ Call to add a handler for each image on load or each tile on draw.
 | `viaGL`        | viaWebGL    | Get or set any attributes given in the [viaWebGL Guide][13]          | 
 | `event-object` | Object      | See **_event-object type chart_** below                                | 
 
+* Assign `seaGL.addHandler('gl-loaded', gl-handler)` to write webGL once with shaders
+* Assign `seaGL.addHandler('gl-drawing', gl-handler)` to write webGL per draw call
 
 | _event-object type chart_ | called on 'tile-drawing' | called on 'tile-loaded' | 
 |------------------------|--------------------------|-------------------------| 
