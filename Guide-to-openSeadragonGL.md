@@ -1,7 +1,7 @@
 # openSeadragonGL methods
 ##`seaGL = new openSeadragonGL(options <optional>)`
 
-| `options`       | Type   | About             | Default        | 
+| Options       | Type   | About             | Default        | 
 |--------------|--------|-------------------|----------------| 
 | `vShader`    | String | file path         | 'vShader.glsl' | 
 | `fShader`   | String | file path         | 'fShader.glsl' | 
@@ -44,7 +44,7 @@
 
 ###`seaGL.button(options)`
 
-| `options`     | Type     | About                                    | Default                | 
+| Options     | Type     | About                                    | Default                | 
 |------------|----------|------------------------------------------|------------------------| 
 | `onClick`  | Function | button-handler function                  | _seaGL.shade_          | 
 | `tooltip`  | String   | Custom button description                | null                   | 
