@@ -6,6 +6,8 @@
 | `tile\_size` | String | glsl uniform name | 'u\_tile\_size'| 
 | `tile\_pos`  | String | glsl uniform name | 'a\_tile\_pos' | 
 
+# openSeadragonGL methods
+
 #`seaGL = new openSeadragonGL(openSD)`
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
