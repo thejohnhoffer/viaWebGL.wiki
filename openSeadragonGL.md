@@ -1,6 +1,14 @@
 ## openSeadragonGL methods
 ###seaGL = new openSeadragonGL(_options_ \<optional\>)
 
+| Option       | Type   | About             | Default        | 
+|--------------|--------|-------------------|----------------| 
+| _vShader_    | String | file path         | 'vShader.glsl' | 
+| _fShader_    | String | file path         | 'fShader.glsl' | 
+| _tile\_size_ | String | glsl uniform name | 'u\_tile\_size'| 
+| _tile\_pos_  | String | glsl uniform name | 'a\_tile\_pos' | 
+
+
 ###seaGL.addHandler(_eventName_, _tile-handler_ \<optional\>)
 
 | Parameter        | Type     | About                                    | 
@@ -14,6 +22,19 @@
 |------------|----------|----------------------------------------------------------------------| 
 | _callback_ | Function | Write _callback_(_event_) to use _seaGL_ shaders on the current tile | 
 | _event_    | Object   | openSeadragon event for ['tile-drawing'][11] or ['tile-loaded'][12]  | 
+
+###seaGL.button(_options_)
+
+| Option     | Type     | About                                    | Default                | 
+|------------|----------|------------------------------------------|------------------------| 
+| _onClick_  | Function | button-handler function                  | _seaGL.shade_          | 
+| _tooltip_  | String   | Custom button description                | null                   | 
+| _prefix_   | String   | Filepath for all icons in openSeadragon  | ''                     | 
+| _name_     | String   | String begins all icons for added button | 'tool'                 | 
+| _srcRest_  | String   | _prefix_ + _name_ +'\_rest.png'          | 'tool\_rest.png'       | 
+| _srcHover_ | String   | _prefix_ + _name_ +'\_hover.png'         | 'tool\_hover.png'      | 
+| _srcDown_  | String   | _prefix_ + _name_ +'\_pressed.png'       | 'tool\_pressed.png'    | 
+| _srcGroup_ | String   | _prefix_ + _name_ +'\_grouphover.png'    | 'tool\_grouphover.png' | 
 
 [11]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-drawing
 [12]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-loaded
