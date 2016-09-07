@@ -8,7 +8,7 @@
 
 # openSeadragonGL methods
 
-#`seaGL = new openSeadragonGL(openSD)`
+##`seaGL = new openSeadragonGL(openSD)`
 | Parameter        | Type     | About                                    | 
 |------------------|----------|------------------------------------------| 
 | `openSD`         | OpenSeadragon.Viewer   | [Initialized][9] with [Options][10] | 
