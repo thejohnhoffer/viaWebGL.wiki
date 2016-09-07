@@ -38,6 +38,9 @@ Call to add a handler for each image on load or each tile on draw.
 | `callback` | Function | Write `callback(event)` to use `seaGL` shaders on the tile         | 
 | `event`    | Object   | openSeadragon event for ['tile-drawing'][11] or ['tile-loaded'][12]  | 
 
+* Assign `seaGL.addHandler('gl-loaded', tile-handler)` to set conditions for `callback(event)`.
+* Assign `seaGL.addHandler('gl-drawing', tile-handler)` to set conditions for `callback(event)`.
+
 ##`seaGL.addHandler(eventName, gl-handler)`
 **returns None**
 
@@ -45,6 +48,8 @@ Call to add a handler for each image on load or each tile on draw.
 |------------------|----------|------------------------------------------| 
 | `eventName`      | String   | "gl-drawing" or "gl-loaded"              | 
 | `gl-handler`     | Function | Needed for custom access to the webGL API| 
+
+Call to add a handler for each WebGL on loaded shaders or each draw call.
 
 ###`gl-handler(viaGL, event-object)`
 **Returns None**
@@ -54,8 +59,8 @@ Call to add a handler for each image on load or each tile on draw.
 | `viaGL`        | viaWebGL    | Get or set any attributes given in the [viaWebGL Guide][13]          | 
 | `event-object` | Object      | See **_event-object type chart_** below                                | 
 
-* Assign `seaGL.addHandler('gl-loaded', gl-handler)` to write webGL once with shaders
-* Assign `seaGL.addHandler('gl-drawing', gl-handler)` to write webGL per draw call
+* Assign `seaGL.addHandler('gl-loaded', gl-handler)` to write webGL once with shaders.
+* Assign `seaGL.addHandler('gl-drawing', gl-handler)` to write webGL per draw call.
 
 | _event-object type chart_ | called on 'tile-drawing' | called on 'tile-loaded' | 
 |------------------------|--------------------------|-------------------------| 
