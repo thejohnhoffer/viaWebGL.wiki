@@ -16,7 +16,7 @@
 | `eventName`      | String   | "tile-drawing" or "tile-loaded"          | 
 | `tile-handler`   | Function | If none— sends each tile to shaders once | 
 
-* ###`tile-handler(callback, event)`
+###`tile-handler(callback, event)`
 
 | Parameter  | Type     | About                                                                | 
 |------------|----------|----------------------------------------------------------------------| 
@@ -30,7 +30,7 @@
 | `eventName`      | String   | "gl-drawing" or "gl-loaded"              | 
 | `gl-handler`     | Function | Needed for custom access to the webGL API| 
 
-* ###`gl-handler(viaGL, event-object)`
+###`gl-handler(viaGL, event-object)`
 
 | Parameter      | Type        | About                                                                | 
 |----------------|-------------|----------------------------------------------------------------------| 
