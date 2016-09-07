@@ -1,12 +1,15 @@
-# openSeadragonGL methods
-#`seaGL = new openSeadragonGL(<options>)`
-
-| Options       | Type   | About             | Default        | 
+# openSeadragonGL attributes
+| Attribute    | Type   | About             | Default        | 
 |--------------|--------|-------------------|----------------| 
 | `vShader`    | String | file path         | 'vShader.glsl' | 
 | `fShader`   | String | file path         | 'fShader.glsl' | 
 | `tile\_size` | String | glsl uniform name | 'u\_tile\_size'| 
 | `tile\_pos`  | String | glsl uniform name | 'a\_tile\_pos' | 
+
+#`seaGL = new openSeadragonGL(openSD)`
+| Parameter        | Type     | About                                    | 
+|------------------|----------|------------------------------------------| 
+| `openSD`         | OpenSeadragon.Viewer   | [Initialized][9] with [Options][10] | 
 
 
 ##`seaGL.addHandler(eventName, <tile-handler>)`
@@ -55,6 +58,8 @@
 | `srcDown`  | String   | `prefix` + `name` +'\_pressed.png'       | 'tool\_pressed.png'    | 
 | `srcGroup` | String   | `prefix` + `name` +'\_grouphover.png'    | 'tool\_grouphover.png' | 
 
+[9]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#Viewer
+[10]: https://openseadragon.github.io/docs/OpenSeadragon.html#.Options
 [11]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-drawing
 [12]: https://openseadragon.github.io/docs/OpenSeadragon.Viewer.html#.event:tile-loaded
 [13]: https://github.com/thejohnhoffer/viaWebGL/wiki/Guide-to-viaWebGL
