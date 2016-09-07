@@ -3,7 +3,7 @@
 * __viaWebGL__: A standalone kit lets you quickly run [GLSL shaders][4] on an Image or Canvas.
 * __openSeadragonGL__: With [__openSeadragon__][5] and __viaWebGL__, this kit lets you run [GLSL shaders][4] on many kinds of [big zoomable images][8].
 
-### Both tools use two customizable webGL GLSL Shaders
+### You need two customizable GLSL Shaders
 * [Basic vShader and fShader][20]
 
 ## Read the [guide to openSeaDragonGL][2]
