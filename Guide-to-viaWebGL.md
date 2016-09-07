@@ -15,7 +15,11 @@
 #`viaGL = new viaWebGL(<options>)`
 Pass `<options>` keys for any viaWebGL attributes.
 
-##`viaGL.init()`
+##`viaGL.init(<source>)`
+
+| Parameters       | Type   | About             |
+|--------------|--------|-------------------|
+| `source`    | HTMLImageElement | Pass image to `container` through shaders  |
 Call when all viaGL attributes have been set as needed.
 
 ###`gl-handler(viaGL, event-object)`
