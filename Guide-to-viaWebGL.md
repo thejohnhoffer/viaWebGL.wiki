@@ -1,8 +1,8 @@
 # viaWebGL attributes
 | Options       | Type   | About             | Default        | 
 |--------------|--------|-------------------|----------------| 
-| `vShader`    | String | file path         | 'vShader.glsl' | 
-| `fShader`   | String | file path         | 'fShader.glsl' | 
+| `vShader`    | String | path/to/*.glsl or shader code | 'vShader.glsl' | 
+| `fShader`   | String | path/to/*.glsl or shader code | 'fShader.glsl' | 
 | `tile_size` | String | glsl uniform vec2 | 'u\_tile\_size'| 
 | `tile_pos`  | String | glsl varying vec2 | 'a\_tile\_pos' | 
 | `pos`  | String | glsl varying vec2 | 'a\_pos' | 
