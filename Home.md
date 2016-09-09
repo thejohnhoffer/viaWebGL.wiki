@@ -3,8 +3,15 @@
 * __viaWebGL__: A standalone kit lets you quickly run [GLSL shaders][4] on an Image or Canvas.
 * __openSeadragonGL__: With [__openSeadragon__][5] and __viaWebGL__, this plugin lets you run [GLSL shaders][4] on many kinds of [big zoomable images][8].
 
-### You need two customizable GLSL Shaders
-* [Basic vShader and fShader][20]
+### How my code works:
+* viaWebGL renders each tile to the offscreen `WebGLRenderingContext`
+* Then openSeadragonGL sends the rendered tile into the drawn Canvas via
+    * On the `'tile-drawing'` event of `OpenSeadragon.Viewer`
+        * `CanvasRenderingContext2D.drawImage(WebGLRenderingContext.canvas)`
+        * (Sets the WebGL context's canvas directly to the visible tile's 2D canvas)
+    * On the `'tile-loaded'` event of `OpenSeadragon.Viewer`
+        * `HTMLImageElement.src = WebGLRenderingContext.canvas.toDataURL()`
+        * (Sets the WebGL context's canvas to a string as an image source)
 
 ## Read the [guide to openSeaDragonGL][2]
 **[Get all the code][10] — [See the source][14]**
