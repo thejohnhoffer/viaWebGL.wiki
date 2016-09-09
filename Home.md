@@ -4,8 +4,8 @@
 * __openSeadragonGL__: With [__openSeadragon__][5] and __viaWebGL__, this plugin lets you run [GLSL shaders][4] on many kinds of [big zoomable images][8].
 
 ### How the code works:
-* **viaWebGL** renders each tile to the offscreen `WebGLRenderingContext`
-* Then **openSeadragonGL** sends the rendered tile into the drawn Canvas via
+* **viaWebGL** renders each tile to a `WebGLRenderingContext`
+* Then **openSeadragonGL** sends the rendered tile to be drawn
     * On the `'tile-drawing'` event of `OpenSeadragon.Viewer`
         * `CanvasRenderingContext2D.drawImage(WebGLRenderingContext.canvas)`
         * (Sets the WebGL context's canvas directly to the visible tile's 2D canvas)
